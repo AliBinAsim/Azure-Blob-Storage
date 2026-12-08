@@ -1,0 +1,6 @@
+{
+  "name": "Azure Blob Studio Playground",
+  "description": "Interactive Microsoft Azure Portal, Storage Explorer, and Azure CLI simulator for hands-on Azure Blob Storage practice with real rule enforcement, lifecycle time-travel, RBAC, SAS testing, and AI Cloud Mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
